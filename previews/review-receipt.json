@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 41536,
-    "path": "\\\\?\\C:\\github\\poiesis\\pastoral-stockyard-rail\\dist\\pastoral-stockyard-rail.10d",
+    "path": "\\/?/<workspace>/poiesis/pastoral-stockyard-rail/dist/pastoral-stockyard-rail.10d",
     "sha256": "19cbfd5e10e4a5f7e97aec16388af1259f8f107d9b4e8c9a38dc91ce69df149d"
   },
   "textures": {
