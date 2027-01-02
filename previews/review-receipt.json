@@ -19,7 +19,7 @@
       0.675000011920929,
       0.0
     ],
-    "colors": "canonical-SurfaceReading",
+    "colors": "absent-renderer-default",
     "field_representation": "QuantizedMesh",
     "holo_segment_count": 2,
     "lighting": {
@@ -42,7 +42,7 @@
         0.40824830532073975
       ]
     },
-    "materials": "canonical-MAT1",
+    "materials": "canonical-MAT5",
     "normals": "authored",
     "requested_camera_distance": 12.577099800109863,
     "screen_space_ao_available": true,
@@ -60,16 +60,21 @@
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 41536,
-    "path": "\\/?/<workspace>/poiesis/pastoral-stockyard-rail/dist/pastoral-stockyard-rail.10d",
-    "sha256": "19cbfd5e10e4a5f7e97aec16388af1259f8f107d9b4e8c9a38dc91ce69df149d"
+    "bytes": 49088,
+    "path": "\\\\?\\C:\\github\\poiesis\\pastoral-stockyard-rail\\dist\\pastoral-stockyard-rail.10d",
+    "sha256": "94aa135a5203efec6c3aef4ed5f560be3837e0b50141fec2a1ec18fd02873dee"
   },
   "textures": {
-    "status": "no HMC supplied; renderer fallback textures may be used"
+    "asset_key": "outputs/pastoral-stockyard-rail.10d",
+    "auto_discovered": true,
+    "hmc_path": "\\\\?\\C:\\github\\poiesis\\pastoral-stockyard-rail\\dist\\pastoral-stockyard-rail.hmc",
+    "hmc_sha256": "88137a15e74357881c6ddf09ffa7ea19cc4debbb66cef78fba7859ad1a20df78",
+    "requested": 0,
+    "resident": 0
   },
   "views": [
     {
-      "bytes": 338273,
+      "bytes": 702932,
       "camera_distance_applied": 12.577099800109863,
       "camera_distance_requested": 12.577099800109863,
       "camera_pitch": 0.2800000011920929,
@@ -80,12 +85,12 @@
       ],
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
-      "height": 2048,
-      "sha256": "d4d59369af094f0fb0cec620df98323eb2e519fb0c32d68f8bf5cfc10d2ff38c",
-      "width": 2048
+      "height": 768,
+      "sha256": "3cfa0f29aa4c461b01cead16d8a745554bfaf9872c40dbfa6d0aef08edba25b3",
+      "width": 768
     },
     {
-      "bytes": 155254,
+      "bytes": 672142,
       "camera_distance_applied": 12.577099800109863,
       "camera_distance_requested": 12.577099800109863,
       "camera_pitch": 0.11999999731779099,
@@ -96,12 +101,12 @@
       ],
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
-      "height": 2048,
-      "sha256": "8024c8430912fadcfded8362ebc46364d06778dd5dcdea2ba0e272b42283700f",
-      "width": 2048
+      "height": 768,
+      "sha256": "808b28d578c59982b1c47b1a4245e8a6177c52f8338b1cbe121b0c34a1e93521",
+      "width": 768
     },
     {
-      "bytes": 135009,
+      "bytes": 666783,
       "camera_distance_applied": 12.577099800109863,
       "camera_distance_requested": 12.577099800109863,
       "camera_pitch": 0.11999999731779099,
@@ -112,9 +117,9 @@
       ],
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
-      "height": 2048,
-      "sha256": "1ade43cbe6390c2849b965d5a388a0453e881d1eeccc7abb7ab837644bd155cc",
-      "width": 2048
+      "height": 768,
+      "sha256": "2b0151333a3f1f2d6a7908e1c291fc6985a2a0d2d9171891acc854697a1af787",
+      "width": 768
     }
   ]
 }
