@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 49088,
-    "path": "\\\\?\\C:\\github\\poiesis\\pastoral-stockyard-rail\\dist\\pastoral-stockyard-rail.10d",
+    "path": "pastoral-stockyard-rail/dist/pastoral-stockyard-rail.10d",
     "sha256": "94aa135a5203efec6c3aef4ed5f560be3837e0b50141fec2a1ec18fd02873dee"
   },
   "textures": {
     "asset_key": "outputs/pastoral-stockyard-rail.10d",
     "auto_discovered": true,
-    "hmc_path": "\\\\?\\C:\\github\\poiesis\\pastoral-stockyard-rail\\dist\\pastoral-stockyard-rail.hmc",
+    "hmc_path": "pastoral-stockyard-rail/dist/pastoral-stockyard-rail.hmc",
     "hmc_sha256": "88137a15e74357881c6ddf09ffa7ea19cc4debbb66cef78fba7859ad1a20df78",
     "requested": 0,
     "resident": 0
